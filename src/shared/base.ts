@@ -6,6 +6,7 @@ import { smoothTo } from './smooth-scroll';
 import { useReferenceCursor } from './cursor';
 import { revealContent } from './motion';
 import { actionUrl } from './navigation';
+import { resolveDefaultMedia } from './media';
 
 export type SectionName = keyof typeof defaults;
 export type Config = Record<string, any>;
@@ -20,7 +21,7 @@ export class TarwadahElement extends LitElement {
   private stopScroll?:()=>void;
   private stopReveal?:()=>void;
   private connection=0;
-  protected get settings(): Config { return localize({ ...defaults[this.section], ...this.config },language()); }
+  protected get settings(): Config { return localize(resolveDefaultMedia({ ...defaults[this.section], ...this.config }),language()); }
   protected get ui() {return language()==='ar'?{decrease:'تقليل الكمية',increase:'زيادة الكمية',pause:'إيقاف حركة الآراء',resume:'استئناف حركة الآراء'}:{decrease:'Decrease quantity',increase:'Increase quantity',pause:'Pause testimonials',resume:'Resume testimonials'};}
 
   static registerSallaComponent(name: string) {

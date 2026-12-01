@@ -7,12 +7,16 @@
         "dev": "vite",
         "build": "tsc --noEmit && vite build",
         "sync:defaults": "node scripts/sync-template-defaults.mjs",
+        "media:package": "node scripts/package-default-media.mjs",
+        "test": "node scripts/check-layout.mjs && node scripts/check-motion.mjs && node scripts/check-design.mjs && node scripts/check-testimonials.mjs",
         "preview": "vite --host 127.0.0.1",
         "preview:public": "tw-preview"
     },
     "devDependencies": {
         "@salla.sa/twilight-bundles": "0.1.63",
         "@types/node": "^26.6.4",
+        "playwright": "^1.65.1",
+        "sharp": "^0.35.6",
         "typescript": "^5.9.3",
         "vite": "^5.0.0"
     },
