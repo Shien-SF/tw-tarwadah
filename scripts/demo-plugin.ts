@@ -46,9 +46,9 @@ export function tarwadahDemoPages(): Plugin {
             return res.end(await server.transformIndexHtml(pathname, html));
           } catch (error) { return next(error as Error); }
         }
-        if (!pathname?.startsWith('/__salla_demo/templates') || !['POST','PUT','PATCH','DELETE'].includes(req.method || '')) return next();
-        res.statusCode=403;res.setHeader('Content-Type','application/json; charset=utf-8');
-        return res.end(JSON.stringify({error:'standalone_bundle',message:'هذه مجموعة عناصر مستقلة؛ قوالب الهبوط محفوظة خارج نسخة التقديم.'}));
+        // Let the SDK handle template saving, validation and registry updates.
+        // Even a component bundle needs one saved template for public previews.
+        return next();
 
       }});
       server.middlewares.use(async (req, res, next) => {

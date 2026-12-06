@@ -1,6 +1,6 @@
-import { s as c, w as d, l as n } from "./base-GF4YC-ia.js";
+import { s as c, w as d, l as n } from "./base-hvd8jyva.js";
 import { css as f, html as a } from "lit";
-import { T as h } from "./product-DEjOOVJt.js";
+import { T as h } from "./product-DESLLxOH.js";
 const l = class l extends h {
   constructor() {
     super(...arguments), this.section = "product-strip";

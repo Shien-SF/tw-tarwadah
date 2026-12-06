@@ -8,7 +8,7 @@
         "build": "tsc --noEmit && vite build",
         "sync:defaults": "node scripts/sync-template-defaults.mjs",
         "media:package": "node scripts/package-default-media.mjs",
-        "test": "node scripts/check-layout.mjs && node scripts/check-motion.mjs && node scripts/check-design.mjs && node scripts/check-testimonials.mjs",
+        "test": "node scripts/check-raw-dist.mjs && node scripts/check-layout.mjs && node scripts/check-motion.mjs && node scripts/check-design.mjs && node scripts/check-testimonials.mjs && node scripts/check-template-save.mjs",
         "preview": "vite --host 127.0.0.1",
         "preview:public": "tw-preview"
     },

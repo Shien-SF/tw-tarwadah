@@ -1424,7 +1424,17 @@
             }
         }
     ],
-    "templates": [],
+    "templates": [
+        {
+            "id": "aede5697-14fb-4db9-a792-9d12226dfa71",
+            "path": "templates.kouba-oud-wood",
+            "category_id": "665151403",
+            "primary_color": "",
+            "thumbnail": "https://cdn.assets.salla.network/previews/nsahtcg5gzsd/assets/b4d951296b6a12064bb543d673cc52ff9210c556f642180390c29e34b4b9be99/templates-thumbs/kouba-oud-wood.webp",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/nsahtcg5gzsd/kouba-oud-wood"
+        }
+    ],
     "demo_settings": {
         "mock_product": {
             "enabled": true,
